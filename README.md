@@ -2,7 +2,9 @@
 a led chaser ornament, for [hack club advent](https://advent.hackclub.com/) <br/>
 
 this design was inspired off of the big dipper constellation! (aka the big star spoon next to polaris) <br/>
-each star in the constellation will light up in sequence using a cd4017 IC and an astable 555 timer. use the potentiometer to change the speed of the lights!
+each star in the constellation will light up in sequence using a cd4017 IC and an astable 555 timer. use the potentiometer to change the speed of the lights! <br/>
+
+also can be hung up on your christmas tree as an ornament using its 4mm hole :3c <br/>
 
 ## aura pics n whatnot (schematic, pcb, 3d pics)
 ![schematic](https://github.com/geg-tech/starry-ornament/blob/main/aura%20pics%20and%20images/schematic.png?raw=true)
